@@ -1,0 +1,149 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f8fafc;
+  color: #222;
+}
+
+header {
+  background: #222;
+  color: #fff;
+  padding: 20px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2em;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin-left: 18px;
+  font-weight: bold;
+  transition: color 0.2s;
+}
+
+nav a:hover {
+  color: #ffa500;
+}
+
+main {
+  padding: 30px;
+  min-height: 70vh;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+}
+
+.product-card, .cart-item {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  padding: 18px;
+  text-align: center;
+  box-shadow: 0 2px 7px rgba(0,0,0,0.03);
+}
+
+.product-card img, .cart-item img {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.product-card h3 {
+  margin: 12px 0 6px;
+  font-size: 1.15em;
+}
+
+.product-card p {
+  margin: 8px 0;
+  color: #555;
+}
+
+.price {
+  color: #1a8917;
+  font-weight: bold;
+  font-size: 1.1em;
+}
+
+button, .btn {
+  padding: 10px 20px;
+  background: #1a8917;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-size: 1em;
+  transition: background 0.2s;
+}
+
+button.remove, .btn.remove {
+  background: #ea3c3c;
+}
+
+button:hover, .btn:hover {
+  background: #176d12;
+}
+
+button.remove:hover, .btn.remove:hover {
+  background: #c82323;
+}
+
+.cart-list {
+  margin-bottom: 30px;
+}
+
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 12px;
+  justify-content: space-between;
+}
+
+.cart-item .details {
+  flex: 1;
+  text-align: left;
+}
+
+.cart-total {
+  font-weight: bold;
+  font-size: 1.2em;
+  margin-top: 18px;
+}
+
+.payment-form {
+  max-width: 400px;
+  background: #fff;
+  padding: 24px;
+  border-radius: 12px;
+  margin: 0 auto;
+  box-shadow: 0 2px 7px rgba(0,0,0,0.05);
+}
+
+.payment-form label {
+  display: block;
+  margin: 12px 0 4px;
+}
+
+.payment-form input {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 4px;
+  border: 1px solid #bbb;
+}
+
+@media (max-width: 600px) {
+  main { padding: 12px; }
+  .products-grid { grid-template-columns: 1fr; }
+}
